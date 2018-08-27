@@ -13,7 +13,7 @@ First clone the repository using the command
 
 `git clone https://github.com/wimvanrees/growth_SM2018.git`
 
-where USERNAME needs to replaced by the username of your gitlab account under which you have been given access. After cloning, go into the main `growth_SM2018` folder and do the following:
+After cloning, go into the main `growth_SM2018` folder and do the following:
 * `mkdir build_cmake`
 * `cmake .. -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Release ..` (here you can replace gcc and g++ with your own compilers)
 * `make -j`
