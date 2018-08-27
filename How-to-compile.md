@@ -1,0 +1,39 @@
+The code has been successfully compiled and run on Mac and Linux. To compile the executable, there are a couple of things you will need handy before.
+
+* a C++ compiler that supports C++11 - I have used the GNU compiler successfully
+* the cmake build system : [cmake](https://cmake.org/)
+* the VTK library, version 7 or higher: [VTK](https://www.vtk.org/)
+* the Intel Threading Building Blocks library : [TBB](https://www.threadingbuildingblocks.org/)
+
+On Mac, you can get all these through the [homebrew](https://brew.sh/) package manager - on Linux, for the main distributions, through their native package manager (eg APT).
+
+Once these are installed, you should be able to compile the code.
+
+First clone the repository using the command
+
+`git clone https://USERNAME@github.com/wimvanrees/growth_SM2018.git`
+
+where USERNAME needs to replaced by the username of your gitlab account under which you have been given access. After cloning, go into the main `growth_SM2018` folder and do the following:
+* `mkdir build_cmake`
+* `cmake .. -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Release ..` (here you can replace gcc and g++ with your own compilers)
+* `make -j`
+
+In the middle step, cmake will attempt to find your installations of VTK and TBB, and give an error if they can not be found. In addition, cmake will install the following external libraries on which the code relies:
+* [Eigen3](http://eigen.tuxfamily.org/index.php?title=Main_Page)
+* [libigl](http://libigl.github.io/libigl/)
+* [triangle](https://www.cs.cmu.edu/~quake/triangle.html)
+* [HLBFGS](https://xueyuhanlang.github.io/software/HLBFGS/)
+* [Gtest](https://github.com/google/googletest)
+
+All of these are required, if something goes wrong then the building will be stopped. Of these, the HLBFGS source code is included in the repository, the others will be downloaded from their respective (open-source) repositories.
+
+Finally, cmake will look for the following (optional) libraries:
+* [GSL](https://www.gnu.org/software/gsl/)
+* [Doxygen](http://www.doxygen.org/)
+
+If cmake finishes the build correctly, you can go ahead with the third command `make -j` to actually compile the code. The compilation will produce
+* a library `lib/libshell` that contains all the basic structures and operators
+* an executable `bin/testshell` that contains a couple of tests on the different operators
+* an executable `bin/shell` that contains all the currently defined simulation cases
+
+The latter is the one where all of the interesting stuff happens; find more [here](how-to-run).
