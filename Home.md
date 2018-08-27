@@ -5,4 +5,6 @@ The code consists of three parts:
 * an executable that implements different simulation cases (`src/simulations`)
 * a set of test functions to test basic parts of the library (`test/testshell`)
 
-Please see the following two pages for instructions on compiling and running the code.
+Please see the following two pages for instructions on compiling and running the code:
+* [compilation](how-to-compile)
+* [running](how-to-run)
