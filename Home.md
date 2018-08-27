@@ -6,5 +6,5 @@ The code consists of three parts:
 * a set of test functions to test basic parts of the library (`test/testshell`)
 
 Please see the following two pages for instructions on compiling and running the code:
-* [compilation](how-to-compile)
+* [compiling](how-to-compile)
 * [running](how-to-run)
