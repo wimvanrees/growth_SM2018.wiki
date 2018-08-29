@@ -2,7 +2,7 @@ The code has been successfully compiled and run on Mac and Linux. To compile the
 
 * a C++ compiler that supports C++11 - I have used the GNU compiler successfully
 * the cmake build system : [cmake](https://cmake.org/)
-* the VTK library, version 7 or higher: [VTK](https://www.vtk.org/)
+* the VTK library, version 6 or higher: [VTK](https://www.vtk.org/)
 * the Intel Threading Building Blocks library : [TBB](https://www.threadingbuildingblocks.org/)
 
 On Mac, you can get all these through the [homebrew](https://brew.sh/) package manager - on Linux, for the main distributions, through their native package manager (eg APT).
