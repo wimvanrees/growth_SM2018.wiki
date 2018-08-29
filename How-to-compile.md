@@ -18,7 +18,7 @@ After cloning, go into the main `growth_SM2018` folder and do the following:
 * `cmake .. -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Release ..` (here you can replace gcc and g++ with your own compilers)
 * `make -j`
 
-In the middle step, cmake will attempt to find your installations of VTK and TBB, and give an error if they can not be found. In addition, cmake will install the following external libraries on which the code relies:
+In the middle step, cmake will attempt to find your installations of VTK and TBB, and give an error if they can not be found. In addition, cmake will download and install the following external libraries on which the code relies:
 * [Eigen3](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 * [libigl](http://libigl.github.io/libigl/)
 * [triangle](https://www.cs.cmu.edu/~quake/triangle.html)
