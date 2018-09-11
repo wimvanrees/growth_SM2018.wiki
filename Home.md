@@ -9,4 +9,4 @@ Please see the following two pages for instructions on compiling and running the
 * [compiling](how-to-compile)
 * [running](how-to-run)
 
-For reproducing the results in the paper, we provide the shell scripts in the `scripts/` folder of the repository that have all the settings for those specific cases. 
+For reproducing the results in the paper, we provide shell scripts in the `scripts/` folder of the repository, which have all the settings for all reported simulations.
