@@ -8,3 +8,5 @@ The code consists of three parts:
 Please see the following two pages for instructions on compiling and running the code:
 * [compiling](how-to-compile)
 * [running](how-to-run)
+
+For reproducing the results in the paper, we provide the shell scripts in the `scripts/` folder of the repository that have all the settings for those specific cases. The script `scripts/run_all_4dprinting_testcases.sh` rely on the printpath files in the `printpaths/` folder.
