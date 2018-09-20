@@ -4,8 +4,9 @@ The code has been successfully compiled and run on Mac and Linux. To compile the
 * the cmake build system : [cmake](https://cmake.org/)
 * the VTK library, version 6 or higher: [VTK](https://www.vtk.org/)
 * the Intel Threading Building Blocks library : [TBB](https://www.threadingbuildingblocks.org/)
+* HLBFGS - A hybrid L-BFGS optimization framework : [HLBFGS](https://xueyuhanlang.github.io/software/HLBFGS/)
 
-On Mac, you can get all these through the [homebrew](https://brew.sh/) package manager - on Linux, for the main distributions, through their native package manager (eg APT).
+On Mac, you can the first four through the [homebrew](https://brew.sh/) package manager - on Linux, for the main distributions, through their native package manager (eg APT). For HLBFGS, please make sure to unzip the source files in the directory `external/HLBFGS/` -- this is where cmake will look for them.
 
 Once these are installed, you should be able to compile the code.
 
