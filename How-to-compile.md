@@ -8,6 +8,8 @@ The code has been successfully compiled and run on Mac and Linux. To compile the
 
 On Mac, you can the first four through the [homebrew](https://brew.sh/) package manager - on Linux, for the main distributions, through their native package manager (eg APT). For HLBFGS, please make sure to unzip the source files in the directory `external/HLBFGS/` -- this is where cmake will look for them.
 
+NOTE: please be aware that these components might be have licenses that are different and/or incompatible with the license under which I'm distributing my source code.
+
 Once these are installed, you should be able to compile the code.
 
 First clone the repository using the command
