@@ -1,4 +1,4 @@
-This code implements the methodology and algorithms to simulate growing plates and shells, as simulated by the 2018 Soft Matter paper "Shape of phytomimetic printed layers"
+This code implements the methodology and algorithms to simulate growing plates and shells, as simulated by the 2018 Soft Matter paper "Mechanics of biomimetic 4D printed structures"
 
 The code consists of three parts:
 * a library that contains all the common methods and classes (`src/libshell`)
