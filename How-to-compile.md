@@ -25,10 +25,9 @@ In the middle step, cmake will attempt to find your installations of VTK and TBB
 * [Eigen3](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 * [libigl](http://libigl.github.io/libigl/)
 * [triangle](https://www.cs.cmu.edu/~quake/triangle.html)
-* [HLBFGS](https://xueyuhanlang.github.io/software/HLBFGS/)
 * [Gtest](https://github.com/google/googletest)
 
-All of these are required, if something goes wrong then the building will be stopped. Of these, the HLBFGS source code is included in the repository, the others will be downloaded from their respective (open-source) repositories.
+All of these are required, if something goes wrong then the building will be stopped. 
 
 Finally, cmake will look for the following (optional) libraries:
 * [GSL](https://www.gnu.org/software/gsl/)
