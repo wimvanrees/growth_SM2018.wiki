@@ -4,19 +4,20 @@ The code has been successfully compiled and run on Mac and Linux. To compile the
 * the cmake build system : [cmake](https://cmake.org/)
 * the VTK library, version 6 or higher: [VTK](https://www.vtk.org/)
 * the Intel Threading Building Blocks library : [TBB](https://www.threadingbuildingblocks.org/)
-* HLBFGS - A hybrid L-BFGS optimization framework : [HLBFGS](https://xueyuhanlang.github.io/software/HLBFGS/)
 
-On Mac, you can the first four through the [homebrew](https://brew.sh/) package manager - on Linux, for the main distributions, through their native package manager (eg APT). For HLBFGS, please make sure to unzip the source files in the directory `external/HLBFGS/` -- this is where cmake will look for them.
+On Mac, you can the first four through the [homebrew](https://brew.sh/) package manager - on Linux, for the main distributions, through their native package manager (eg APT). 
 
-NOTE: please be aware that these components might be have licenses that are different and/or incompatible with the license under which I'm distributing my source code.
-
-Once these are installed, you should be able to compile the code.
-
-First clone the repository using the command
+Once you have these, there are a few more steps. First clone the repository using the command
 
 `git clone https://github.com/wimvanrees/growth_SM2018.git`
 
-After cloning, go into the main `growth_SM2018` folder and do the following:
+After that, we need to install [HLBFGS](https://xueyuhanlang.github.io/software/HLBFGS/). This is an open-source hybrid L-BFGS implementation, however we have changed a few things in their source files to provide a better interface with our code. Their open-source license is unclear so I could not directly include the modified sources with my repository. Therefore, the procedure for installing HLBFGS is as follows:
+* Download [HLBFGS](https://xueyuhanlang.github.io/software/HLBFGS/)
+* Unzip the source files in the directory `growth_SM2018/external/HLBFGS/`
+* Change your working directory to this `growth_SM2018/external/HLBFGS` directory by `cd`-ing into it
+* Once you're in that directory, you can apply the patch by typing `patch -s -p0 < ../hlbfgs.patch` 
+
+After this is done, you can go into the main `growth_SM2018` folder and do the following:
 * `mkdir build_cmake`
 * `cmake .. -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Release ..` (here you can replace gcc and g++ with your own compilers)
 * `make -j`
@@ -24,7 +25,7 @@ After cloning, go into the main `growth_SM2018` folder and do the following:
 In the middle step, cmake will attempt to find your installations of VTK and TBB, and give an error if they can not be found. In addition, cmake will download and compile the following external libraries on which the code relies:
 * [Eigen3](http://eigen.tuxfamily.org/index.php?title=Main_Page)
 * [libigl](http://libigl.github.io/libigl/)
-* [triangle](https://www.cs.cmu.edu/~quake/triangle.html)
+* [triangle](https://www.cs.cmu.edu/~quake/triangle.html) -- but we use the LIBIGL repository to download the source if needed
 * [Gtest](https://github.com/google/googletest)
 
 All of these are required, if something goes wrong then the building will be stopped. 
