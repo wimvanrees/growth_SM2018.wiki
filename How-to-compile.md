@@ -19,6 +19,7 @@ After that, we need to install [HLBFGS](https://xueyuhanlang.github.io/software/
 
 After this is done, you can go into the main `growth_SM2018` folder and do the following:
 * `mkdir build_cmake`
+* `cd build_cmake`
 * `cmake .. -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=g++ -DCMAKE_BUILD_TYPE=Release ..` (here you can replace gcc and g++ with your own compilers)
 * `make -j`
 
