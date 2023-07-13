@@ -17,7 +17,7 @@ the solver will tell you that you need to specify a testcase. The testcases are 
 
 which will make sure that control moves to the code in [Sim_Monolayer_Growth](https://github.com/wimvanrees/growth_SM2018/blob/master/src/simulations/Sim_Monolayer_Growth.cpp). You can check that file and notice that in the `run` method, it wants you to specify a specific testcase out of all the testcases implemented in that file. So you can run `./shell -sim monolayer_growth -case basic_disk` to run a simulation of a growing disk, as implemented in the function `run_basic_disk` in `Sim_MonolayerGrowth`. Inside that function you can look at the arguments again, to see how you can modify the testcase to your liking by changing the disk dimensions, growth pattern, thickness, material properties,, etc. So your final command might look something like (for example)
 
-`./shell -case basic_disk -growthcase ortho -h 0.01 -innerR 0.05 -res 512 -s1 0.05 -s2 0.05`
+`./shell -case basic_disk -growthcase ortho -h 0.01 -innerR 0.05 -res 512 -s1 0.05 -s2 0.0`
 
 which sets custom values for the growth profile (orthotropic with growth factors 0.05 in radial dimension, 0.0 in azimuthal), thickness, inner radius (i.e. disk is transformed to annulus), and resolution.
 
